@@ -29,11 +29,16 @@
     width: 68mm;
     background: #232325;
     color: #f4f4f5;
-    padding: 13mm 7.5mm 11mm 7.5mm;
+    padding: 15mm 7.5mm 14mm 7.5mm;
     display: flex;
     flex-direction: column;
-    gap: 6.5mm;
+    justify-content: space-between;
     flex-shrink: 0;
+  }
+  .sidebar-top {
+    display: flex;
+    flex-direction: column;
+    gap: 7mm;
   }
   .avatar-wrap {
     display: flex;
@@ -41,8 +46,8 @@
     margin-bottom: 1mm;
   }
   .avatar {
-    width: 34mm;
-    height: 34mm;
+    width: 35mm;
+    height: 35mm;
     border-radius: 50%;
     object-fit: cover;
     border: 2.5px solid #3f3f46;
@@ -55,9 +60,9 @@
     color: #ffffff;
   }
   .identity .role {
-    margin-top: 2mm;
+    margin-top: 2.5mm;
     font-size: 8pt;
-    line-height: 1.35;
+    line-height: 1.4;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: #a1a1aa;
@@ -69,35 +74,35 @@
     letter-spacing: 0.1em;
     color: #e4e4e7;
     border-bottom: 1px solid #3f3f46;
-    padding-bottom: 1.5mm;
-    margin-bottom: 2.5mm;
+    padding-bottom: 1.6mm;
+    margin-bottom: 3mm;
     font-weight: 700;
   }
   .skill-group {
-    margin-bottom: 2.6mm;
+    margin-bottom: 3.2mm;
   }
   .skill-group:last-child {
     margin-bottom: 0;
   }
   .skill-label {
-    font-size: 7.5pt;
+    font-size: 7.7pt;
     font-weight: 700;
     color: #d4d4d8;
-    margin-bottom: 0.6mm;
+    margin-bottom: 0.7mm;
   }
   .skill-items {
-    font-size: 7.6pt;
-    line-height: 1.4;
+    font-size: 7.8pt;
+    line-height: 1.45;
     color: #a1a1aa;
   }
   .contact-list {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 1.8mm;
-    font-size: 7.6pt;
+    gap: 2.4mm;
+    font-size: 7.8pt;
     color: #d4d4d8;
-    line-height: 1.35;
+    line-height: 1.38;
   }
   .contact-list a {
     color: #e4e4e7;
@@ -111,34 +116,34 @@
     color: #71717a;
   }
   .lang-row {
-    font-size: 7.8pt;
+    font-size: 8pt;
     color: #d4d4d8;
   }
 
   .main {
     flex: 1;
-    padding: 13mm 11mm 11mm 11mm;
+    padding: 15mm 11.5mm 14mm 11.5mm;
     display: flex;
     flex-direction: column;
-    gap: 6mm;
+    justify-content: space-between;
   }
   .section-title {
-    font-size: 9.5pt;
+    font-size: 9.8pt;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.09em;
     color: #18181b;
     border-bottom: 1.2px solid #e4e4e7;
-    padding-bottom: 1.4mm;
-    margin-bottom: 3mm;
+    padding-bottom: 1.8mm;
+    margin-bottom: 3.8mm;
   }
   .profile-text {
-    font-size: 8.8pt;
-    line-height: 1.55;
+    font-size: 9.2pt;
+    line-height: 1.65;
     color: #3f3f46;
   }
   .entry {
-    margin-bottom: 4.5mm;
+    margin-bottom: 5.5mm;
   }
   .entry:last-child {
     margin-bottom: 0;
@@ -150,106 +155,111 @@
     gap: 4mm;
   }
   .entry-title {
-    font-size: 9.4pt;
+    font-size: 9.8pt;
     font-weight: 700;
     color: #18181b;
   }
   .entry-date {
-    font-size: 7.8pt;
+    font-size: 8.2pt;
     color: #71717a;
     white-space: nowrap;
     font-weight: 500;
   }
   .entry-sub {
-    font-size: 8pt;
+    font-size: 8.4pt;
     color: #52525b;
-    margin-top: 0.5mm;
-    margin-bottom: 1.8mm;
+    margin-top: 0.8mm;
+    margin-bottom: 2.6mm;
     font-weight: 500;
   }
   .bullets {
-    padding-left: 3.8mm;
+    padding-left: 4mm;
     display: flex;
     flex-direction: column;
-    gap: 1.4mm;
+    gap: 2.4mm;
   }
   .bullets li {
-    font-size: 8.4pt;
-    line-height: 1.48;
+    font-size: 8.8pt;
+    line-height: 1.56;
     color: #3f3f46;
   }
   .edu-item {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    margin-bottom: 3mm;
+    margin-bottom: 4.5mm;
     gap: 4mm;
   }
   .edu-item:last-child {
     margin-bottom: 0;
   }
   .edu-school {
-    font-size: 8.8pt;
+    font-size: 9.2pt;
     font-weight: 700;
     color: #18181b;
   }
   .edu-deg {
-    font-size: 8.1pt;
+    font-size: 8.5pt;
     color: #52525b;
-    margin-top: 0.5mm;
+    margin-top: 0.9mm;
+    line-height: 1.45;
   }
 </style>
 </head>
 <body>
   <aside class="sidebar">
-    <div class="avatar-wrap">
-      <img class="avatar" src="assets/portrait.png" alt="Emenike Chinenye James">
+    <div class="sidebar-top">
+      <div class="avatar-wrap">
+        <img class="avatar" src="assets/portrait.png" alt="Emenike Chinenye James">
+      </div>
+
+      <div class="identity">
+        <h1>Emenike Chinenye James</h1>
+        <div class="role">Full-Stack Developer &amp; UI/UX Designer</div>
+      </div>
+
+      <div class="side-section">
+        <h2>Technical Skills</h2>
+        <div class="skill-group">
+          <div class="skill-label">Languages</div>
+          <div class="skill-items">Python, TypeScript, JavaScript, Go, Kotlin, Dart, SQL</div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Frontend &amp; Mobile</div>
+          <div class="skill-items">Next.js, React, Electron, Android (Kotlin), Flutter, HTML/CSS</div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Backend &amp; Data</div>
+          <div class="skill-items">FastAPI, REST APIs, PostgreSQL, Redis, MCP, WhatsApp/Telegram/X bridges</div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Systems &amp; Verification</div>
+          <div class="skill-items">Linux, systemd, multi-tenant isolation, TLA+ model checking</div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-label">Design &amp; Media</div>
+          <div class="skill-items">Figma (UI/UX), Adobe Premiere Pro, After Effects, Final Cut Pro, CapCut</div>
+        </div>
+      </div>
     </div>
 
-    <div class="identity">
-      <h1>Emenike Chinenye James</h1>
-      <div class="role">Full-Stack Developer &amp; UI/UX Designer</div>
-    </div>
+    <div class="sidebar-top">
+      <div class="side-section">
+        <h2>Contacts</h2>
+        <ul class="contact-list">
+          <li><span class="contact-k">Location</span>Umuahia, Nigeria</li>
+          <li><span class="contact-k">Email</span><a href="mailto:emechijam@gmail.com">emechijam@gmail.com</a></li>
+          <li><span class="contact-k">Phone</span>+(234) 703 956 6528</li>
+          <li><span class="contact-k">Portfolio</span><a href="https://emechijam.github.io">emechijam.github.io</a></li>
+          <li><span class="contact-k">GitHub</span><a href="https://github.com/emechijam">github.com/emechijam</a></li>
+          <li><span class="contact-k">Links</span><a href="https://linktr.ee/emechijam">linktr.ee/emechijam</a></li>
+        </ul>
+      </div>
 
-    <div class="side-section">
-      <h2>Technical Skills</h2>
-      <div class="skill-group">
-        <div class="skill-label">Languages</div>
-        <div class="skill-items">Python, TypeScript, JavaScript, Go, Kotlin, Dart, SQL</div>
+      <div class="side-section">
+        <h2>Languages</h2>
+        <div class="lang-row">English (Fluent)</div>
       </div>
-      <div class="skill-group">
-        <div class="skill-label">Frontend &amp; Mobile</div>
-        <div class="skill-items">Next.js, React, Electron, Android (Kotlin), Flutter, HTML/CSS</div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-label">Backend &amp; Data</div>
-        <div class="skill-items">FastAPI, REST APIs, PostgreSQL, Redis, MCP, WhatsApp/Telegram/X bridges</div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-label">Systems &amp; Verification</div>
-        <div class="skill-items">Linux, systemd, multi-tenant isolation, TLA+ model checking</div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-label">Design &amp; Media</div>
-        <div class="skill-items">Figma (UI/UX), Adobe Premiere Pro, After Effects, Final Cut Pro, CapCut</div>
-      </div>
-    </div>
-
-    <div class="side-section">
-      <h2>Contacts</h2>
-      <ul class="contact-list">
-        <li><span class="contact-k">Location</span>Umuahia, Nigeria</li>
-        <li><span class="contact-k">Email</span><a href="mailto:emechijam@gmail.com">emechijam@gmail.com</a></li>
-        <li><span class="contact-k">Phone</span>+(234) 703 956 6528</li>
-        <li><span class="contact-k">Portfolio</span><a href="https://emechijam.github.io">emechijam.github.io</a></li>
-        <li><span class="contact-k">GitHub</span><a href="https://github.com/emechijam">github.com/emechijam</a></li>
-        <li><span class="contact-k">Links</span><a href="https://linktr.ee/emechijam">linktr.ee/emechijam</a></li>
-      </ul>
-    </div>
-
-    <div class="side-section">
-      <h2>Languages</h2>
-      <div class="lang-row">English (Fluent)</div>
     </div>
   </aside>
 
@@ -257,7 +267,7 @@
     <section>
       <div class="section-title">Profile</div>
       <p class="profile-text">
-        Full-stack developer, Figma UI/UX designer, and Electronics &amp; Computer Engineering undergraduate. I design products in Figma and build them end to end across backend APIs, web, desktop, Android, and messaging channels — grounded by 2+ years of commercial video editing and motion graphics work.
+        Full-stack developer, Figma UI/UX designer, and Electronics &amp; Computer Engineering student. I design products in Figma and build them end to end across backend APIs, web, desktop, Android, and messaging channels — grounded by 2+ years of commercial video editing and motion graphics work.
       </p>
     </section>
 
@@ -301,10 +311,10 @@
       <div class="edu-item">
         <div>
           <div class="edu-school">Alex Ekwueme Federal University, Ndufu-Alike (AE-FUNAI)</div>
-          <div class="edu-deg">B.Eng in Electronics and Computer Engineering (In Progress) · Ikwo, Ebonyi State, Nigeria</div>
+          <div class="edu-deg">B.Eng in Electronics and Computer Engineering · Ikwo, Ebonyi State, Nigeria</div>
           <div class="edu-deg">Member, Google Developer Student Clubs (GDSC AE-FUNAI) — web bootcamp &amp; demo-day projects (HTML/CSS/JS)</div>
         </div>
-        <div class="entry-date">In Progress</div>
+        <div class="entry-date">2023</div>
       </div>
 
       <div class="edu-item">
