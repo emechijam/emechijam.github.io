@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emenike Chinenye James — Full-Stack Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Emenike Chinenye James (emechijam) — Full-stack software developer, Figma UI/UX designer, Electronics & Computer Engineering graduate, and video editor in Nigeria. Chief Engineer at Materialless Creations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://emechijam.github.io/">
+  <meta property="og:title" content="Emenike Chinenye James — Full-Stack Developer & UI/UX Designer">
+  <meta property="og:description" content="I design products in Figma and build them end to end — from Electronics Engineering and video storytelling to production AI systems.">
+  <meta property="og:image" content="https://emechijam.github.io/assets/portrait.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Emenike Chinenye James (@emechijam)">
+  <meta name="twitter:description" content="Full-stack developer, UI/UX product designer, and Electronics & Computer Engineering graduate in Nigeria.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f1ec;
+      --ink: #161614;
+      --muted: #5a5955;
+      --faint: #8a8882;
+      --border: #e5e2da;
+      --accent: #161614;
+      --accent-ink: #faf9f6;
+      --tag-bg: #efede7;
+      --max: 920px;
+      --radius: 12px;
+    }
+    [data-theme="dark"] {
+      --bg: #111110;
+      --surface: #191918;
+      --surface-alt: #21211f;
+      --ink: #f2f1ed;
+      --muted: #a6a49d;
+      --faint: #75736c;
+      --border: #2a2a27;
+      --accent: #f2f1ed;
+      --accent-ink: #111110;
+      --tag-bg: #232320;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    a { color: inherit; }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .theme-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .theme-btn:hover { border-color: var(--muted); }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--faint);
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: clamp(40px, 6vw, 60px);
+      line-height: 1.06;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--muted);
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 580px;
+      margin-bottom: 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      transition: transform 0.12s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .hero-photo {
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-top: 1px solid var(--border);
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 28px;
+      gap: 16px;
+    }
+    .section-kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--faint);
+    }
+    h2 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: clamp(30px, 4vw, 38px);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+
+    /* Story */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .story-prose p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 15.5px;
+    }
+    .story-prose p strong { color: var(--ink); font-weight: 600; }
+    .quote-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .quote-box blockquote {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 24px;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .quote-box .caption {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .timeline {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .tl-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .tl-year {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--faint);
+      margin-bottom: 6px;
+    }
+    .tl-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .tl-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Work cards */
+    .work-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+    .work-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .work-title {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .work-meta {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--faint);
+    }
+    .work-desc {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 16px;
+      max-width: 720px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11.5px;
+      background: var(--tag-bg);
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Architecture diagram */
+    .arch-box {
+      margin: 20px 0 18px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      overflow-x: auto;
+    }
+    .arch-caption {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      color: var(--faint);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .arch-box svg {
+      width: 100%;
+      min-width: 620px;
+      height: auto;
+      display: block;
+    }
+
+    /* Four disciplines */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .pillar h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .pillar p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* CV Download Card */
+    .cv-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .cv-thumb {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+    }
+    .cv-info h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .cv-info p {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin-bottom: 18px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 56px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .foot-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .foot-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .foot-links a {
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    .foot-links a:hover {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 48px 0 40px; gap: 24px; }
+      .hero-photo { width: 112px; height: 112px; order: -1; }
+      .story-grid { grid-template-columns: 1fr; gap: 24px; }
+      .timeline { grid-template-columns: 1fr 1fr; }
+      .pillars { grid-template-columns: 1fr; }
+      .cv-card { grid-template-columns: 1fr; }
+      .cv-thumb { max-width: 200px; }
+      .nav-links a.hide-sm { display: none; }
+    }
+    @media (max-width: 480px) {
+      .timeline { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">Emenike Chinenye James</a>
+      <nav class="nav-links">
+        <a href="#story">Story</a>
+        <a href="#work">Work</a>
+        <a class="hide-sm" href="#craft">Craft</a>
+        <a href="#cv">CV</a>
+        <a class="hide-sm" href="#contact">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle theme">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Abuja, Nigeria · @emechijam</div>
+        <h1>I design products in Figma and <em>build them end to end.</em></h1>
+        <p class="hero-lead">
+          Full-stack software developer, UI/UX product designer, and Electronics &amp; Computer Engineering graduate. Chief Engineer at <strong>Materialless Creations</strong>, building <strong>LeoBook</strong> across Python, TypeScript, Go, Kotlin, and PostgreSQL — shaped by years of visual storytelling and motion design.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="assets/Emenike-Chinenye-James-CV.pdf" download="Emenike-Chinenye-James-CV.pdf">
+            Download CV (PDF)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/emechijam" target="_blank" rel="noopener">
+            GitHub
+          </a>
+          <a class="btn btn-secondary" href="#story">
+            Read my story
+          </a>
+        </div>
+      </div>
+      <img class="hero-photo" src="assets/portrait.png" alt="Emenike Chinenye James">
+    </div>
+
+    <section id="story">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">01 · Origin</div>
+          <h2>Gradatim Ferociter — Step by Step, Ferociously</h2>
+        </div>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-prose">
+          <p>
+            In 2020, during the COVID lockdown at age 19, I did not own a computer. I was studying <strong>Electronics and Computer Engineering</strong> at Alex Ekwueme Federal University, Ndufu-Alike (AE-FUNAI), and wrote an eight-page proposal to my family asking for a laptop so I could learn software development and build a hymn-book app for my church community.
+          </p>
+          <p>
+            By February 2021 I had written the product specification for <strong>The Faith Tabernacle Hymn Book (FTH)</strong> — multilingual hymns, solfas, KJV Bible, notes, and congregation projection — and joined <strong>GDSC AE-FUNAI</strong> to ship my first web projects in HTML, CSS, and JavaScript.
+          </p>
+          <p>
+            Before and after graduating with my B.Eng in 2023, I funded myself and sharpened my visual eye as a <strong>video editor and motion graphics designer</strong>, editing long-form and short-form content for channels like <strong>African ID</strong> (98.4K subscribers, 15M+ views) and <strong>Pelumi Nubi</strong> (13.3K subscribers, ~500K views). That craft taught me pacing, hierarchy, and how a screen should <em>feel</em> — habits I carried straight into <strong>Figma UI/UX design</strong>.
+          </p>
+          <p>
+            In 2025, everything converged: I built <strong>FTH Mobile</strong> in Flutter, crossed into full-stack engineering with <strong>atom-pwa</strong> in November 2025, and spent 2026 building <strong>LeoBook</strong> — a multi-tenant AI sports analytics platform spanning backend APIs, Go services, PostgreSQL/Redis, web/desktop/Android clients, messaging bridges, and TLA+ formal verification.
+          </p>
+        </div>
+
+        <aside class="quote-box">
+          <blockquote>“Studying electronics engineering is not a mistake… Step by step, ferociously, I will.”</blockquote>
+          <div class="caption">
+            From my 2020 lockdown proposal to family before owning my first laptop. Six years later, the same design-first, systems-minded discipline drives everything I build.
+          </div>
+        </aside>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">2020 – 2021</div>
+          <div class="tl-title">Foundations &amp; GDSC</div>
+          <div class="tl-desc">Lockdown laptop proposal, FTH app spec, GDSC AE-FUNAI web bootcamp projects.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2022 – 2024</div>
+          <div class="tl-title">B.Eng &amp; Video Craft</div>
+          <div class="tl-desc">Graduated Electronics &amp; Computer Engineering (2023); 15M+ YouTube views edited; Flutter &amp; Figma study.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2025</div>
+          <div class="tl-title">FTH &amp; Full-Stack Leap</div>
+          <div class="tl-desc">Shipped FTH Mobile (Flutter) and crossed into end-to-end full-stack engineering with atom-pwa.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2026</div>
+          <div class="tl-title">Production Systems</div>
+          <div class="tl-desc">5,800+ commits building LeoBook across Python, TypeScript, Go, Kotlin, PostgreSQL, and TLA+.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">02 · Selected Work</div>
+          <h2>Products &amp; Systems Built</h2>
+        </div>
+      </div>
+
+      <div class="work-list">
+        <article class="work-card">
+          <div class="work-top">
+            <h3 class="work-title">LeoBook — Multi-Tenant AI Sports Analytics Platform</h3>
+            <span class="work-meta">Chief Engineer &amp; Full-Stack Developer · Nov 2025 – Present</span>
+          </div>
+          <p class="work-desc">
+            Designed in Figma and engineered end to end at Materialless Creations. LeoBook combines quantitative sports modeling, multi-provider AI agent workflows, and real-time social assistants across web, desktop, Android, WhatsApp, Telegram, and X — backed by strict tenant isolation and TLA+ verified safety invariants.
+          </p>
+
+          <div class="arch-box">
+            <div class="arch-caption">System Overview · Multi-Client &amp; Multi-Service Architecture</div>
+            <svg viewBox="0 0 760 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LeoBook system architecture diagram">
+              <defs>
+                <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" opacity="0.55"/>
+                </marker>
+              </defs>
+              <!-- Clients -->
+              <rect x="8" y="14" width="165" height="36" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="90" y="36" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">Next.js WebUI (TS)</text>
+
+              <rect x="8" y="60" width="165" height="36" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="90" y="82" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">Electron &amp; Android (Kotlin)</text>
+
+              <rect x="8" y="106" width="165" height="36" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="90" y="128" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">WhatsApp · Telegram · X</text>
+
+              <!-- Edge -->
+              <rect x="218" y="42" width="128" height="72" rx="8" stroke="currentColor" stroke-opacity="0.35" fill="currentColor" fill-opacity="0.05"/>
+              <text x="282" y="74" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600" font-family="Inter, sans-serif">Go Edge Proxy</text>
+              <text x="282" y="92" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="10.5" font-family="JetBrains Mono, monospace">leobook-edge</text>
+
+              <!-- Core API -->
+              <rect x="390" y="20" width="162" height="116" rx="8" stroke="currentColor" stroke-opacity="0.45" fill="currentColor" fill-opacity="0.07"/>
+              <text x="471" y="52" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="700" font-family="Inter, sans-serif">FastAPI + Agent Core</text>
+              <text x="471" y="72" text-anchor="middle" fill="currentColor" opacity="0.65" font-size="10.5" font-family="JetBrains Mono, monospace">Python · MCP · Quant</text>
+              <text x="471" y="92" text-anchor="middle" fill="currentColor" opacity="0.65" font-size="10.5" font-family="JetBrains Mono, monospace">Tenant Isolation</text>
+              <text x="471" y="112" text-anchor="middle" fill="currentColor" opacity="0.65" font-size="10.5" font-family="JetBrains Mono, monospace">Provider Bridge</text>
+
+              <!-- Data & Specs -->
+              <rect x="596" y="14" width="154" height="44" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="673" y="40" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">PostgreSQL 16 + Redis</text>
+
+              <rect x="596" y="68" width="154" height="44" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="673" y="94" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">Go Ingestion Worker</text>
+
+              <rect x="596" y="122" width="154" height="44" rx="7" stroke="currentColor" stroke-opacity="0.28" fill="currentColor" fill-opacity="0.03"/>
+              <text x="673" y="148" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="600" font-family="Inter, sans-serif">TLA+ Formal Specs</text>
+
+              <!-- Connectors -->
+              <line x1="173" y1="32" x2="215" y2="62" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="173" y1="78" x2="215" y2="78" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="173" y1="124" x2="215" y2="94" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="346" y1="78" x2="387" y2="78" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="552" y1="54" x2="593" y2="36" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="552" y1="78" x2="593" y2="90" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+              <line x1="552" y1="108" x2="593" y2="142" stroke="currentColor" stroke-opacity="0.45" marker-end="url(#arr)"/>
+            </svg>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Python / FastAPI</span>
+            <span class="tag">TypeScript / Next.js</span>
+            <span class="tag">Go</span>
+            <span class="tag">Kotlin / Android</span>
+            <span class="tag">Electron</span>
+            <span class="tag">PostgreSQL 16</span>
+            <span class="tag">Redis</span>
+            <span class="tag">TLA+</span>
+            <span class="tag">Figma UI/UX</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top">
+            <h3 class="work-title">FTH Mobile — The Faith Tabernacle Hymn Book</h3>
+            <span class="work-meta">Product Designer &amp; Flutter Developer · 2025 (Spec: Feb 2021)</span>
+          </div>
+          <p class="work-desc">
+            A cross-platform Flutter companion designed to bring hymnals, solfas, audio/organ learning materials, KJV Bible reading, note-taking, multilingual Nigerian language support, and congregation screen projection into one fast, accessible app.
+          </p>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Android / iOS / Web</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top">
+            <h3 class="work-title">Video Editing &amp; Motion Graphics</h3>
+            <span class="work-meta">Freelance / Creator Partnerships · 2+ Years</span>
+          </div>
+          <p class="work-desc">
+            Edited long-form documentaries, travel stories, and short-form social videos with custom motion graphics. Contributed to <strong>African ID</strong> reaching <strong>98.4K subscribers and 15M+ views</strong>, and <strong>Pelumi Nubi</strong> reaching <strong>13.3K subscribers and nearly 500K views</strong>.
+          </p>
+          <div class="tags">
+            <span class="tag">Adobe Premiere Pro</span>
+            <span class="tag">After Effects</span>
+            <span class="tag">Final Cut Pro</span>
+            <span class="tag">CapCut</span>
+            <span class="tag">Motion Design</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top">
+            <h3 class="work-title">Prototypes &amp; Community Projects</h3>
+            <span class="work-meta">2021 – 2026</span>
+          </div>
+          <p class="work-desc">
+            <strong>atom-pwa</strong> (Nov 2025, 193 commits): my first end-to-end full-stack sports PWA combining Python backend/DB with service-worker frontend. <strong>LeoBook-Lite</strong> (Mar 2026): standalone RL training and chunked multi-GB model sync. <strong>GDSC AE-FUNAI</strong> (2021): Team Vault web bootcamp demo-day project.
+          </p>
+          <div class="tags">
+            <span class="tag">PWA</span>
+            <span class="tag">Python</span>
+            <span class="tag">HTML / CSS / JS</span>
+            <span class="tag">GDSC AE-FUNAI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="craft">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">03 · How I Work</div>
+          <h2>Four Disciplines, One Builder</h2>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <h3>Electronics &amp; Systems Thinking</h3>
+          <p>Trained in Electronics and Computer Engineering (B.Eng, AE-FUNAI 2023). I think in signals, failure modes, state machines, and clean interfaces — not just isolated screens.</p>
+        </div>
+        <div class="pillar">
+          <h3>UI/UX Design in Figma</h3>
+          <p>I design every product I build before writing production code, working out layout hierarchy, responsive behavior, and how an interaction should feel.</p>
+        </div>
+        <div class="pillar">
+          <h3>Full-Stack Software Engineering</h3>
+          <p>Comfortable moving from Figma to React/Next.js/Kotlin/Flutter, down through FastAPI and Go services, PostgreSQL schemas, Linux/systemd ops, and TLA+ model checking.</p>
+        </div>
+        <div class="pillar">
+          <h3>Visual &amp; Motion Storytelling</h3>
+          <p>Years of editing 15M+ views of YouTube content sharpened my sense of rhythm, clarity, and visual polish — skills that show up directly in my interfaces and product copy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">04 · Curriculum Vitae</div>
+          <h2>Downloadable CV</h2>
+        </div>
+      </div>
+
+      <div class="cv-card">
+        <img class="cv-thumb" src="assets/cv-preview.png" alt="Preview of Emenike Chinenye James CV">
+        <div class="cv-info">
+          <h3>Emenike Chinenye James — One-Page CV</h3>
+          <p>
+            Clean, ATS-readable A4 PDF covering full-stack software engineering, UI/UX design (Figma), video editing &amp; motion graphics, and my B.Eng in Electronics &amp; Computer Engineering.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/Emenike-Chinenye-James-CV.pdf" download="Emenike-Chinenye-James-CV.pdf">
+              Download PDF
+            </a>
+            <a class="btn btn-secondary" href="assets/Emenike-Chinenye-James-CV.pdf" target="_blank" rel="noopener">
+              Open in Browser
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap foot-inner">
+      <div>
+        <strong>Emenike Chinenye James</strong> · Abuja, Nigeria
+      </div>
+      <div class="foot-links">
+        <a href="mailto:emechijam@gmail.com">emechijam@gmail.com</a>
+        <a href="https://github.com/emechijam" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linktr.ee/emechijam" target="_blank" rel="noopener">Linktree</a>
+        <a href="assets/Emenike-Chinenye-James-CV.pdf" download="Emenike-Chinenye-James-CV.pdf">CV (PDF)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("themeToggle");
+      const root = document.documentElement;
+      const saved = localStorage.getItem("emechijam-theme");
+      if (saved === "dark") {
+        root.setAttribute("data-theme", "dark");
+        btn.textContent = "Light";
+      }
+      btn.addEventListener("click", function () {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("emechijam-theme", "light");
+          btn.textContent = "Dark";
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("emechijam-theme", "dark");
+          btn.textContent = "Light";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

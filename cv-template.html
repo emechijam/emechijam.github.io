@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Emenike Chinenye James — CV</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    width: 210mm;
+    height: 297mm;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+    color: #18181b;
+    background: #ffffff;
+    display: flex;
+    overflow: hidden;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Left Sidebar — honoring original dark column design */
+  .sidebar {
+    width: 68mm;
+    background: #232325;
+    color: #f4f4f5;
+    padding: 13mm 7.5mm 11mm 7.5mm;
+    display: flex;
+    flex-direction: column;
+    gap: 6.5mm;
+    flex-shrink: 0;
+  }
+  .avatar-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1mm;
+  }
+  .avatar {
+    width: 34mm;
+    height: 34mm;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid #3f3f46;
+  }
+  .identity h1 {
+    font-size: 16.5pt;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+  }
+  .identity .role {
+    margin-top: 2mm;
+    font-size: 8pt;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #a1a1aa;
+    font-weight: 600;
+  }
+  .side-section h2 {
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #e4e4e7;
+    border-bottom: 1px solid #3f3f46;
+    padding-bottom: 1.5mm;
+    margin-bottom: 2.5mm;
+    font-weight: 700;
+  }
+  .skill-group {
+    margin-bottom: 2.6mm;
+  }
+  .skill-group:last-child {
+    margin-bottom: 0;
+  }
+  .skill-label {
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #d4d4d8;
+    margin-bottom: 0.6mm;
+  }
+  .skill-items {
+    font-size: 7.6pt;
+    line-height: 1.4;
+    color: #a1a1aa;
+  }
+  .contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8mm;
+    font-size: 7.6pt;
+    color: #d4d4d8;
+    line-height: 1.35;
+  }
+  .contact-list a {
+    color: #e4e4e7;
+    text-decoration: none;
+  }
+  .contact-k {
+    display: block;
+    font-size: 6.7pt;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #71717a;
+  }
+  .lang-row {
+    font-size: 7.8pt;
+    color: #d4d4d8;
+  }
+
+  /* Main Right Column */
+  .main {
+    flex: 1;
+    padding: 13mm 11mm 11mm 11mm;
+    display: flex;
+    flex-direction: column;
+    gap: 5.5mm;
+  }
+  .section-title {
+    font-size: 9.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: #18181b;
+    border-bottom: 1.2px solid #e4e4e7;
+    padding-bottom: 1.4mm;
+    margin-bottom: 2.8mm;
+  }
+  .profile-text {
+    font-size: 8.6pt;
+    line-height: 1.52;
+    color: #3f3f46;
+  }
+  .entry {
+    margin-bottom: 4.2mm;
+  }
+  .entry:last-child {
+    margin-bottom: 0;
+  }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4mm;
+  }
+  .entry-title {
+    font-size: 9.2pt;
+    font-weight: 700;
+    color: #18181b;
+  }
+  .entry-date {
+    font-size: 7.8pt;
+    color: #71717a;
+    white-space: nowrap;
+    font-weight: 500;
+  }
+  .entry-sub {
+    font-size: 8pt;
+    color: #52525b;
+    margin-top: 0.5mm;
+    margin-bottom: 1.5mm;
+    font-weight: 500;
+  }
+  .bullets {
+    padding-left: 3.8mm;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2mm;
+  }
+  .bullets li {
+    font-size: 8.2pt;
+    line-height: 1.45;
+    color: #3f3f46;
+  }
+  .edu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2.5mm;
+    gap: 4mm;
+  }
+  .edu-item:last-child {
+    margin-bottom: 0;
+  }
+  .edu-school {
+    font-size: 8.7pt;
+    font-weight: 700;
+    color: #18181b;
+  }
+  .edu-deg {
+    font-size: 8pt;
+    color: #52525b;
+    margin-top: 0.4mm;
+  }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5mm;
+    margin-top: 1.5mm;
+  }
+  .tag {
+    font-size: 7.2pt;
+    background: #f4f4f5;
+    color: #27272a;
+    padding: 0.7mm 2mm;
+    border-radius: 2px;
+    border: 0.5px solid #e4e4e7;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="avatar-wrap">
+      <img class="avatar" src="assets/portrait.png" alt="Emenike Chinenye James">
+    </div>
+
+    <div class="identity">
+      <h1>Emenike Chinenye James</h1>
+      <div class="role">Full-Stack Developer &amp; UI/UX Product Designer</div>
+    </div>
+
+    <div class="side-section">
+      <h2>Technical Skills</h2>
+      <div class="skill-group">
+        <div class="skill-label">Languages</div>
+        <div class="skill-items">Python, TypeScript, JavaScript, Go, Kotlin, Dart, SQL</div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label">Frontend &amp; Mobile</div>
+        <div class="skill-items">Next.js, React, Flutter, Electron, Android (Kotlin), HTML/CSS</div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label">Backend &amp; Data</div>
+        <div class="skill-items">FastAPI, REST APIs, PostgreSQL, Redis, MCP, WhatsApp/Telegram/X bridges</div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label">Systems &amp; Verification</div>
+        <div class="skill-items">Linux, systemd, multi-tenant isolation, TLA+ model checking</div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label">Design &amp; Media</div>
+        <div class="skill-items">Figma (UI/UX), Adobe Premiere Pro, After Effects, Final Cut Pro, CapCut</div>
+      </div>
+    </div>
+
+    <div class="side-section">
+      <h2>Contacts</h2>
+      <ul class="contact-list">
+        <li><span class="contact-k">Location</span>Abuja, Nigeria</li>
+        <li><span class="contact-k">Email</span><a href="mailto:emechijam@gmail.com">emechijam@gmail.com</a></li>
+        <li><span class="contact-k">Phone</span>+(234) 703 956 6528</li>
+        <li><span class="contact-k">Portfolio</span><a href="https://emechijam.github.io">emechijam.github.io</a></li>
+        <li><span class="contact-k">GitHub</span><a href="https://github.com/emechijam">github.com/emechijam</a></li>
+        <li><span class="contact-k">Links</span><a href="https://linktr.ee/emechijam">linktr.ee/emechijam</a></li>
+      </ul>
+    </div>
+
+    <div class="side-section">
+      <h2>Languages</h2>
+      <div class="lang-row">English (Fluent)</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section>
+      <div class="section-title">Profile</div>
+      <p class="profile-text">
+        Full-stack software developer, UI/UX designer, and Electronics &amp; Computer Engineering graduate who designs products in Figma and builds them end to end. Over the past year I have shipped a multi-tenant AI sports analytics platform across web, desktop, Android, and messaging channels, building on earlier Flutter/web projects and 2+ years of commercial video editing and motion graphics work for high-reach YouTube channels.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-title">Engineering &amp; Product Experience</div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Chief Engineer &amp; Full-Stack Developer — LeoBook</div>
+          <div class="entry-date">Nov 2025 – Present</div>
+        </div>
+        <div class="entry-sub">Materialless Creations · Independent Production Product</div>
+        <ul class="bullets">
+          <li>Designed UI/UX flows in Figma and built a multi-tenant AI sports intelligence platform across Python/FastAPI APIs, Go edge proxy &amp; ingestion services, PostgreSQL 16, and Redis.</li>
+          <li>Developed and maintained client applications across Next.js/React/TypeScript (WebUI), Electron (Desktop), and Kotlin (Android APK), alongside earlier PWA prototypes (<code>atom-pwa</code>).</li>
+          <li>Built multi-channel social assistant workflows across WhatsApp, Telegram, and X, including streamed document uploads, durable turn recovery, and tenant-scoped access isolation.</li>
+          <li>Applied TLA+ formal specification checking to verify safety invariants across settlement, bankroll controls, and durable conversation processing; managed Linux/systemd production ops.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Product Designer &amp; Flutter Developer — FTH Mobile</div>
+          <div class="entry-date">2025</div>
+        </div>
+        <div class="entry-sub">Materialless Creations · Cross-Platform Flutter/Dart App</div>
+        <ul class="bullets">
+          <li>Designed and built a cross-platform Faith Tabernacle Hymn Book companion in Flutter/Dart — originating from a 2021 product specification for multilingual hymns, KJV Bible access, study notes, and church projection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Creative &amp; Media Experience</div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Video Editor &amp; Motion Graphics Designer</div>
+          <div class="entry-date">2+ Years</div>
+        </div>
+        <div class="entry-sub">Freelance / Creator Partnerships · Premiere Pro, After Effects, Final Cut Pro, CapCut</div>
+        <ul class="bullets">
+          <li><strong>African ID (YouTube):</strong> Edited long-form and short-form culturally focused videos with custom motion graphics, contributing to channel growth to 98.4K subscribers and 15M+ views.</li>
+          <li><strong>Pelumi Nubi (YouTube):</strong> Edited travel storytelling content for cross-continental journeys, supporting channel growth to 13.3K subscribers and nearly 500K views.</li>
+          <li>Translated visual pacing, typography, and motion craft directly into product UI/UX design and frontend polish.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Education &amp; Community</div>
+
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Alex Ekwueme Federal University, Ndufu-Alike (AE-FUNAI)</div>
+          <div class="edu-deg">B.Eng in Electronics and Computer Engineering · Ikwo, Ebonyi State, Nigeria</div>
+          <div class="edu-deg">Member, Google Developer Student Clubs (GDSC AE-FUNAI) — built web bootcamp &amp; demo-day projects (HTML/CSS/JS)</div>
+        </div>
+        <div class="entry-date">2023</div>
+      </div>
+
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Faith Tabernacle Comprehensive Secondary School</div>
+          <div class="edu-deg">Secondary Education · Ovom 1, Aba, Abia State, Nigeria</div>
+        </div>
+        <div class="entry-date">2018</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
